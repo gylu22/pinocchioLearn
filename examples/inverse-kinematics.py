@@ -32,15 +32,13 @@ while True:
     if not i % 10:
         print(f"{i}: error = {err.T}")
     i += 1
-
 if success:
     print("Convergence achieved!")
 else:
     print(
         "\n"
         "Warning: the iterative algorithm has not reached convergence "
-        "to the desired precision"
-    )
+        "to the desired precision")
 
 print(f"\nresult: {q.flatten().tolist()}")
 print(f"\nfinal error: {err.T}")
